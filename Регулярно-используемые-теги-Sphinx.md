@@ -1,4 +1,5 @@
 * Название программы - ``:program:`NextGIS QGIS`   ``
+* Команда или кнопка - ```:guilabel:`Сгруппировать выделенное`   ```.  Any label used in the interface should be marked with this role, including button labels, window titles, field names, menu and menu selection names, and even values in selection lists.
 * Пункт меню - `` :menuselection:`Модули --> Название модуля --> Название команды`. ``
 * Иллюстрация с подписью - `
 ```
@@ -10,7 +11,7 @@
    Выделение нескольких объектов. В таблице атрибутов - режим "Выделенные объекты".
 ```
 
-* Список
+* Список. Перед списком нужна пустая строка.
 ```
 
 * Лесоустроительная информация
