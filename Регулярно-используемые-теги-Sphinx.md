@@ -4,9 +4,9 @@
 
 # Теги
 
-* Название программы - ``:program:`NextGIS QGIS`   ``
-* Команда или кнопка - ```:guilabel:`Сгруппировать выделенное`   ```.  Any label used in the interface should be marked with this role, including button labels, window titles, field names, menu and menu selection names, and even values in selection lists.
-* Пункт меню - `` :menuselection:`Модули --> Название модуля --> Название команды`. ``
+* Название программы - ``:program:`NextGIS QGIS` :program:`NextGIS Web`  ``
+* Команда или кнопка - ```:guilabel:`Сгруппировать выделенное` :guilabel:`Создать`   ```.  Any label used in the interface should be marked with this role, including button labels, window titles, field names, menu and menu selection names, and even values in selection lists.
+* Пункт меню - `` :menuselection:`Модули --> Название --> Название`. ``
 * Иллюстрация с подписью - `
 ```
 .. figure:: _static/LREGQGISSelect.png
