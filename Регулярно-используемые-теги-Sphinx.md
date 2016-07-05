@@ -44,3 +44,11 @@
 Панель инструментов
 -------------------------------
 ```
+
+* Разделы
+```
+=, for sections
+-, for subsections
+^, for subsubsections
+", for paragraphs
+```
