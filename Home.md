@@ -2,7 +2,7 @@
 
 Готовые сборки: 
 * [основная документация](http://docs.nextgis.ru)
-* [английская версия] (http://docs.nextgis.com)
+* [английская версия](http://docs.nextgis.com)
 
 ### Текущие форматы 
 * html
